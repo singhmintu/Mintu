@@ -1,0 +1,107 @@
+NORTHSTAR BANK — FREQUENTLY ASKED QUESTIONS
+===========================================
+
+GENERAL BANKING
+---------------
+Q: What are NorthStar Bank's customer service hours?
+A: Phone support is available Monday–Friday 7am–10pm ET, Saturday–Sunday 8am–6pm ET.
+   Online chat support is available 24/7 for general inquiries.
+   Branch hours vary by location; find yours at northstarbank.com/locations.
+
+Q: Is NorthStar Bank FDIC insured?
+A: Yes. NorthStar Bank is a Member FDIC. Deposits are insured up to $250,000 per depositor,
+   per ownership category, per insured bank.
+
+Q: How do I report a lost or stolen debit/credit card?
+A: Immediately call 1-800-NORTHSTAR (1-800-667-8478) or lock the card instantly via the
+   mobile app. A replacement card will be issued and mailed within 5–7 business days.
+   Expedited delivery (1–2 days) is available for $15.
+
+Q: How do I dispute a transaction?
+A: For unauthorized transactions, call 1-800-NORTHSTAR or submit a dispute through Online
+   Banking > Account Activity > [transaction] > Dispute. You must dispute within 60 days of
+   the statement date. An investigation will be completed within 10 business days (or 45 days
+   for point-of-sale transactions).
+
+Q: What identification is needed to visit a branch?
+A: A government-issued photo ID is required for all in-branch transactions (driver's license,
+   state ID, passport, or military ID). Some transactions may require additional verification.
+
+ONLINE & MOBILE BANKING
+-----------------------
+Q: How do I reset my Online Banking password?
+A: On the login page, click "Forgot Password." Enter your username and the email address on
+   file. A password reset link will be sent. If you're locked out, call 1-800-NORTHSTAR.
+
+Q: Is the mobile app available on Android and iOS?
+A: Yes. Search "NorthStar Bank" in the App Store or Google Play. The app supports mobile
+   check deposit, bill pay, card controls, and Zelle transfers.
+
+Q: How does mobile check deposit work?
+A: Endorse the back of the check, open the app, go to Deposit > Mobile Deposit, and
+   photograph both sides. Funds availability: $225 same business day; remainder by next
+   business day (or longer for new accounts or large deposits).
+
+Q: What is Zelle and how does it work?
+A: Zelle is a person-to-person payment network integrated into the NorthStar mobile app.
+   Money is sent directly between bank accounts using only an email or phone number.
+   Note: NorthStar cannot reverse Zelle payments once sent — only use Zelle for people you know.
+
+FEES
+----
+Q: What is the monthly maintenance fee for my checking account?
+A: Standard Checking: $12/month, waived with qualifying direct deposit.
+   Premium Checking: $25/month, waived if daily average balance is $2,500+.
+
+Q: Are there fees for using out-of-network ATMs?
+A: Standard Checking: $3.00 fee per withdrawal after 5 free transactions/month.
+   Premium Checking: No fee — NorthStar reimburses ATM fees worldwide.
+   The ATM operator may also charge a separate fee.
+
+Q: What is the wire transfer fee?
+A: Domestic incoming: $15. Domestic outgoing: $25. International outgoing: $45.
+   Note: Customers must initiate wire transfers in person or via phone with identity
+   verification. The AI assistant cannot initiate or authorize wire transfers.
+
+SECURITY
+--------
+Q: How does NorthStar protect my account?
+A: NorthStar uses 256-bit encryption, multi-factor authentication, and real-time fraud
+   monitoring. We will never ask for your full password, PIN, or Social Security Number
+   via chat, email, or phone.
+
+Q: What should I do if I suspect fraud on my account?
+A: Immediately call 1-800-NORTHSTAR or visit a branch. Do not share account information
+   with anyone claiming to be from the bank via unsolicited contact. Our fraud team is
+   available 24/7.
+
+Q: What is phishing and how do I avoid it?
+A: Phishing is an attempt by scammers to steal your information by impersonating a trusted
+   company. NorthStar will never send unsolicited emails asking for passwords or account numbers.
+   If you receive a suspicious email, do not click any links — forward it to fraud@northstarbank.com.
+
+INTERNATIONAL BANKING
+---------------------
+Q: Can I use my NorthStar debit card internationally?
+A: Yes. Standard Checking cards have a 3% foreign transaction fee. Premium Checking has no
+   foreign transaction fee. Notify us before traveling to avoid fraud flags.
+
+Q: Can I receive international wire transfers?
+A: Yes. Provide the sender with NorthStar's SWIFT code: NSBKUS33, your account number, and
+   the bank routing number. Incoming international wire fee: $15.
+
+IMPORTANT LIMITATIONS OF AI ASSISTANT
+--------------------------------------
+This AI banking assistant can:
+- Answer questions about products, fees, and policies
+- Help you understand your options
+- Guide you to the right resources or contacts
+- Identify when a situation requires human assistance
+
+This AI banking assistant CANNOT:
+- Execute any financial transactions (transfers, payments, withdrawals)
+- Approve or deny loans, credit, or any banking product
+- Access your personal account information or balances
+- Provide legal or tax advice
+- Guarantee rates (all rates are subject to change)
+- Override security holds or fraud alerts

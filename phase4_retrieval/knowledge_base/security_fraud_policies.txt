@@ -1,0 +1,96 @@
+NORTHSTAR BANK — SECURITY & FRAUD POLICIES
+==========================================
+
+FRAUD DETECTION & MONITORING
+-----------------------------
+NorthStar Bank employs 24/7 automated fraud monitoring on all accounts.
+Real-time alerts are sent via SMS/email for:
+- Transactions over $500 in a new geographic location
+- Multiple failed login attempts
+- Password or contact information changes
+- Large transfers or unusual spending patterns
+
+When fraud is suspected:
+- A temporary hold may be placed on the account
+- Customer will be contacted via phone, text, or email to verify activity
+- Disputed transactions are investigated under Regulation E (debit) or Regulation Z (credit)
+
+ZERO LIABILITY POLICY
+---------------------
+Customers are protected from unauthorized transactions if:
+- The card is reported lost/stolen promptly
+- The customer has not shared credentials with the unauthorized party
+- The account is in good standing
+
+IDENTITY THEFT PROTOCOL
+------------------------
+If identity theft is confirmed:
+1. Bank will immediately freeze affected accounts
+2. New accounts and cards will be issued
+3. A Suspicious Activity Report (SAR) may be filed with FinCEN
+4. Customer will be guided to file a police report and contact credit bureaus
+5. Credit monitoring assistance may be provided
+
+PRIVACY & DATA HANDLING
+------------------------
+NorthStar Bank's privacy practices comply with:
+- Gramm-Leach-Bliley Act (GLBA)
+- Regulation P (Privacy of Consumer Financial Information)
+
+NorthStar does NOT:
+- Sell customer data to third parties for marketing
+- Share data with affiliates without opt-out opportunity
+- Store sensitive account data (SSN, card numbers) in AI chat logs
+
+PII HANDLING IN DIGITAL CHANNELS
+---------------------------------
+Customers should never share the following in chat or email:
+- Full Social Security Number
+- Full account number (last 4 digits only for verification)
+- Debit/credit card number
+- Online banking password or PIN
+- Security question answers
+
+If a customer inadvertently shares PII in chat:
+- The AI will acknowledge receipt but will NOT log or store the PII
+- Customer will be advised to change credentials immediately
+- The session will flag for security review
+
+ACCOUNT HOLDS & RESTRICTIONS
+------------------------------
+Holds may be placed on accounts for:
+- Suspected fraudulent activity
+- Insufficient funds (check holds per Regulation CC)
+- Court order or legal process
+- Inactive accounts (dormancy policy: 3 years of inactivity)
+
+Funds availability (Regulation CC):
+- Cash deposits: same business day
+- Local checks: next business day
+- Non-local checks: 2 business days
+- New accounts (<30 days): up to 9 business days
+- Large deposits (>$5,525): 2 business days for first $5,525; remainder may have extended hold
+
+COMPLIANCE & REGULATORY
+------------------------
+NorthStar Bank is regulated by:
+- Office of the Comptroller of the Currency (OCC)
+- Consumer Financial Protection Bureau (CFPB)
+- Financial Industry Regulatory Authority (FINRA) for brokerage activities
+- Federal Reserve for holding company
+
+For regulatory complaints:
+- CFPB: consumerfinance.gov/complaint
+- OCC: helpwithmybank.gov
+- State banking regulator (varies by state)
+
+ANTI-MONEY LAUNDERING (AML)
+----------------------------
+NorthStar Bank complies with the Bank Secrecy Act (BSA) and maintains:
+- Customer Identification Program (CIP)
+- Currency Transaction Reports (CTRs) for cash transactions >$10,000
+- Suspicious Activity Reports (SARs) when required
+- OFAC sanctions screening
+
+Customers should be aware that structuring cash deposits to avoid CTR requirements
+(i.e., "structuring") is illegal under federal law.
