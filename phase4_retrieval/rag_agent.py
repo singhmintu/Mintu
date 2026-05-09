@@ -33,9 +33,7 @@ CHROMA_COLLECTION = "northstar_banking_kb"
 
 
 def get_embedding_function():
-    return embedding_functions.SentenceTransformerEmbeddingFunction(
-        model_name="all-MiniLM-L6-v2"
-    )
+    return embedding_functions.DefaultEmbeddingFunction()
 
 
 def chunk_document(text: str, chunk_size: int = 400, overlap: int = 80) -> list[str]:
