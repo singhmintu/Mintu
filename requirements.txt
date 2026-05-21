@@ -1,0 +1,26 @@
+# Canvas / Emeritus LMS Downloader – Python dependencies
+# Install with: pip install -r requirements.txt
+# Then run:     playwright install chromium
+
+# Browser automation (persistent context = survives login across runs)
+playwright>=1.44.0
+
+# HTML parsing
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# PDF generation (chapter summaries)
+fpdf2>=2.7.9
+
+# HTTP downloads (file fetching with cookie reuse)
+requests>=2.32.0
+
+# ── optional but strongly recommended ────────────────────────────────────────
+
+# PDF text extraction (used to pull text from downloaded lecture PDFs)
+# Install one or both:
+pypdf>=4.0.0               # fast, pure-Python
+# pdfminer.six>=20221105   # slower but more accurate; uncomment if needed
+
+# Markdown text conversion (already used inline; listed for clarity)
+# markdown2>=2.4.0         # uncomment if you want .md → HTML conversion
